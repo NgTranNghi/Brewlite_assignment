@@ -1,6 +1,4 @@
-# BrewLite – Cashless Coffee Ordering Application
-## Bài tập lớn môn Công nghệ Phần mềm – Trường Đại học Sài Gòn (HK I, 2026–2027)
-### Giảng viên hướng dẫn: ThS. Từ Lãng Phiêu
+# BrewLite
 
 ---
 
